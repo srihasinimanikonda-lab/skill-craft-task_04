@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe4ec, #ffc0cb, #ffffff);
+}
+
+.navbar {
+  color: #ff4d8d;
+  padding: 15px;
+  font-weight: bold;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 350px;
+  margin: 100px auto;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.4);
+}
+
+.card h2 {
+  color: #ff4d8d;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.row {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+button {
+  background: #ff4d8d;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e60073;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+/* ✅ TASK STYLE */
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffe4ec;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+
+.task-text {
+  max-width: 65%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.task-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.task-actions button {
+  padding: 5px 6px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.task-actions button:hover {
+  transform: scale(1.1);
+}

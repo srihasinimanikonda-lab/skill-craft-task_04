@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TaskFlow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+  ⚡ TaskFlow
+</div>
+
+<div class="card">
+  <h2>Manage Your Tasks Efficiently 🚀</h2>
+
+  <input type="text" id="taskInput" placeholder="Enter task..." />
+
+  <div class="row">
+    <input type="date" id="dateInput">
+
+    <select id="hour"></select>
+    <select id="minute"></select>
+    <select id="ampm">
+      <option>AM</option>
+      <option>PM</option>
+    </select>
+
+    <button onclick="addTask()">Add</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
